@@ -11,7 +11,7 @@
 ВАЖЛИВО! Створіть файл .env в папках frontend та backend<br/>
 
 В /backend/.env додати <br/>
-JWT_SECRET_KEY=
+JWT_SECRET_KEY=<br/>
 MUSIC_AI_API_KEY=
 
 В /frontend/.env додати<br/>
