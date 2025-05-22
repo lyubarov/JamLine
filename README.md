@@ -10,11 +10,11 @@
 
 ВАЖЛИВО! Створіть файл .env в папках frontend та backend<br/>
 
-В /backend/.env додати
+В /backend/.env додати <br/>
 JWT_SECRET_KEY=
 MUSIC_AI_API_KEY=
 
-В /frontend/.env додати
+В /frontend/.env додати<br/>
 VITE_BASE_URL = http://localhost:5200/api
 
     1. Ініціалізувати репозиторій в свому редакторі коду -> git init
