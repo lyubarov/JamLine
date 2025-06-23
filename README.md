@@ -8,15 +8,6 @@
 
 ДЛЯ ЗАПУСКУ ПОТРІБНО (всі команди виконуються в терміналі):
 
-ВАЖЛИВО! Створіть файл .env в папках frontend та backend<br/>
-
-В /backend/.env додати <br/>
-JWT_SECRET_KEY=<br/>
-MUSIC_AI_API_KEY=
-
-В /frontend/.env додати<br/>
-VITE_BASE_URL = http://localhost:5200/api
-
     1. Ініціалізувати репозиторій в свому редакторі коду -> git init
     2. Клонувати репозиторій -> git clone https://github.com/lyubarov/bachelor_Kramar.git
     3. Перейти до кореневої папки з проектом -> cd bachelor_Kramar
